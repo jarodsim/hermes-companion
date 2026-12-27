@@ -1,0 +1,1831 @@
+# Hermes Companion. Update with: scripts/translations.py update
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: plasmoid/contents/config/config.qml
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Connection"
+msgstr "Conexão"
+
+#: plasmoid/contents/config/config.qml
+msgid "Updates and notifications"
+msgstr "Atualização e avisos"
+
+#: plasmoid/contents/config/config.qml
+msgid "Privacy"
+msgstr "Privacidade"
+
+#: plasmoid/contents/ui/CompactRepresentation.qml
+#: plasmoid/contents/ui/Fmt.qml
+#: plasmoid/contents/ui/main.qml
+msgid "Privacy mode is on"
+msgstr "Modo de privacidade ligado"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+#: plasmoid/contents/ui/ConfigConnection.qml
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Helper service unavailable: %1"
+msgstr "Serviço auxiliar indisponível: %1"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "Check the status, widget open:"
+msgstr "Consultar o estado, widget aberto:"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 segundo"
+msgstr[1] "%1 segundos"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "Widget closed:"
+msgstr "Widget fechado:"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "Sessions, tasks and scheduled jobs arrive as events. No check ever uses the language model."
+msgstr "Sessões, tarefas e agendamentos chegam por eventos. Nenhuma consulta usa o modelo de linguagem."
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "Statistics period:"
+msgstr "Período das estatísticas:"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 dia"
+msgstr[1] "%1 dias"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "Notifications"
+msgstr "Notificações"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "Hermes, the Gateway or a channel going down and coming back"
+msgstr "Queda e volta do Hermes, do Gateway ou de um canal"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "A scheduled job failed"
+msgstr "Agendamento que falhou"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "A scheduled job finished"
+msgstr "Agendamento concluído"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "A reply is ready while the widget is closed"
+msgstr "Resposta pronta com o widget fechado"
+
+#: plasmoid/contents/ui/ConfigBehavior.qml
+msgid "The answer to a question asked from KRunner is always announced."
+msgstr "A resposta a uma pergunta feita pelo KRunner é sempre avisada."
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "KWallet is not available. The login stays in memory only and will be requested again after a restart."
+msgstr "O KWallet não está disponível. O login fica só na memória e será pedido de novo após reiniciar."
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "Hermes address:"
+msgstr "Endereço do Hermes:"
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "The same one you use in the browser to open the dashboard. Without HTTPS, only private network or Tailscale addresses are accepted."
+msgstr "O mesmo que você usa no navegador para abrir o dashboard. Sem HTTPS, só são aceitos endereços de rede privada ou do Tailscale."
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/pages/PrivateNote.qml
+#: daemon/hermes_companion/privacy.py
+msgid "Hidden by privacy mode"
+msgstr "Oculto pelo modo de privacidade"
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "Status:"
+msgstr "Estado:"
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "Login:"
+msgstr "Login:"
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Sign in with the browser"
+msgstr "Entrar pelo navegador"
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "Sign out"
+msgstr "Sair"
+
+#: plasmoid/contents/ui/ConfigConnection.qml
+msgid "Apply the address before signing in."
+msgstr "Aplique o endereço antes de entrar."
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Privacy mode:"
+msgstr "Modo de privacidade:"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "On"
+msgstr "Ligado"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Off"
+msgstr "Desligado"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Global shortcut:"
+msgstr "Atalho global:"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "none"
+msgstr "nenhum"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Change…"
+msgstr "Mudar…"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "The default combination, Meta+Shift+H, is already taken or was removed. Choose another one under Hermes Companion in the shortcut list."
+msgstr "A combinação padrão, Meta+Shift+H, já está em uso ou foi removida. Escolha outra em Hermes Companion, na lista de atalhos."
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Automatic detection"
+msgstr "Detecção automática"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Turn on when screen recording or sharing is noticed"
+msgstr "Ligar ao perceber gravação ou compartilhamento de tela"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Situation:"
+msgstr "Situação:"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "This is a help, not a guarantee. It does not notice still screenshots (Print key), recorders that read directly from the graphics card, cameras or capture cards, and the first frames may show data. Before recording or sharing, turn the mode on yourself."
+msgstr "É uma ajuda, não uma garantia. Ela não percebe capturas instantâneas (tecla Print), gravadores que leem direto da placa de vídeo, câmeras ou placas de captura, e os primeiros quadros podem mostrar dados. Antes de gravar ou compartilhar, ligue o modo você mesmo."
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Keep showing while the mode is on"
+msgstr "Continuar mostrando com o modo ligado"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Services, channels, memory and default model"
+msgstr "Serviços, canais, memória e modelo padrão"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Tasks and scheduled jobs"
+msgstr "Tarefas e agendamentos"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Conversation titles"
+msgstr "Títulos das conversas"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Conversation content and model"
+msgstr "Conteúdo e modelo da conversa"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Usage and costs"
+msgstr "Uso e custos"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Hermes address and user name"
+msgstr "Endereço do Hermes e nome de usuário"
+
+#: plasmoid/contents/ui/ConfigPrivacy.qml
+msgid "Notifications follow the same choices: whatever is hidden here only produces a generic notice. The connection status always stays visible."
+msgstr "As notificações seguem as mesmas escolhas: o que está oculto aqui gera só um aviso genérico. O estado da conexão continua sempre visível."
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "never"
+msgstr "nunca"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "now"
+msgstr "agora"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 min ago"
+msgstr "há %1 min"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 h ago"
+msgstr "há %1 h"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 day ago"
+msgid_plural "%1 days ago"
+msgstr[0] "há %1 dia"
+msgstr[1] "há %1 dias"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "no next run"
+msgstr "sem próxima execução"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "any moment now"
+msgstr "em instantes"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "in %1 min"
+msgstr "em %1 min"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "today at %1"
+msgstr "hoje às %1"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "tomorrow at %1"
+msgstr "amanhã às %1"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 at %2"
+msgstr "%1 às %2"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1B"
+msgstr "%1 bi"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1M"
+msgstr "%1 mi"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1K"
+msgstr "%1 mil"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "n/a"
+msgstr "n/d"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "< US$ 0.01"
+msgstr "< US$ 0,01"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: daemon/hermes_companion/attach.py
+msgid "Copied text"
+msgstr "Texto copiado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Image"
+msgstr "Imagem"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "File"
+msgstr "Arquivo"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "free"
+msgstr "grátis"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "server default"
+msgstr "padrão do servidor"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 input, %2 output per million tokens"
+msgstr "%1 entrada, %2 saída por milhão de tokens"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "%1 context"
+msgstr "contexto de %1"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Local"
+msgstr "Local"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Terminal"
+msgstr "Terminal"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: daemon/hermes_companion/runner.py
+msgid "Scheduled job"
+msgstr "Agendamento"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Email"
+msgstr "E-mail"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Unknown"
+msgstr "Desconhecida"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Connected"
+msgstr "Conectado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Connected, without real-time updates"
+msgstr "Conectado, sem tempo real"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: plasmoid/contents/ui/pages/SetupPage.qml
+#: daemon/hermes_companion/engine.py
+msgid "Hermes unreachable"
+msgstr "Hermes inacessível"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Configuration error"
+msgstr "Erro de configuração"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Gateway starting"
+msgstr "Gateway iniciando"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: daemon/hermes_companion/auth.py
+msgid "Not signed in"
+msgstr "Sem login"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Not configured"
+msgstr "Não configurado"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Connecting…"
+msgstr "Conectando…"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "OK"
+msgstr "OK"
+
+#: plasmoid/contents/ui/Fmt.qml
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Running"
+msgstr "Em execução"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Ready"
+msgstr "Pronto"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Built-in memory"
+msgstr "Memória interna"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Degraded"
+msgstr "Degradado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Starting"
+msgstr "Iniciando"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Connecting"
+msgstr "Conectando"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Retrying"
+msgstr "Tentando de novo"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Shutting down"
+msgstr "Encerrando"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Needs setup"
+msgstr "Falta configurar"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Unavailable"
+msgstr "Indisponível"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Attention"
+msgstr "Atenção"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Error"
+msgstr "Erro"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Down"
+msgstr "Fora do ar"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Stopped"
+msgstr "Parado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Failed to start"
+msgstr "Falha ao iniciar"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Failure"
+msgstr "Falha"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Disconnected"
+msgstr "Desconectado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Critical"
+msgstr "Crítico"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Disabled"
+msgstr "Desativado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Paused"
+msgstr "Pausado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "No information"
+msgstr "Sem informação"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Completed"
+msgstr "Concluída"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Failed"
+msgstr "Falhou"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Timed out"
+msgstr "Tempo esgotado"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Interrupted"
+msgstr "Interrompida"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Not run yet"
+msgstr "Ainda não executada"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Capture in progress"
+msgstr "Captura em andamento"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Watching. No capture noticed right now"
+msgstr "Observando. Nenhuma captura percebida agora"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Not working: %1"
+msgstr "Não está funcionando: %1"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Not working"
+msgstr "Não está funcionando"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Impossible in this session: on X11, programs read the screen without telling anyone"
+msgstr "Impossível nesta sessão: no X11 os programas leem a tela sem avisar"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Turned off"
+msgstr "Desligada"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Checking…"
+msgstr "Verificando…"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Screen capture noticed (%1). Data hidden"
+msgstr "Captura de tela percebida (%1). Dados ocultos"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Screen capture noticed. Data hidden"
+msgstr "Captura de tela percebida. Dados ocultos"
+
+#: plasmoid/contents/ui/Fmt.qml
+msgid "Checking for screen capture. Data hidden"
+msgstr "Verificando se há captura de tela. Dados ocultos"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/main.qml
+msgid "Helper service unavailable"
+msgstr "Serviço auxiliar indisponível"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "%1 · data from %2"
+msgstr "%1 · dados de %2"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Privacy mode (%1)"
+msgstr "Modo de privacidade (%1)"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/main.qml
+msgid "Privacy mode"
+msgstr "Modo de privacidade"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/main.qml
+msgid "Refresh now"
+msgstr "Atualizar agora"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/main.qml
+msgid "Open the Hermes dashboard"
+msgstr "Abrir dashboard do Hermes"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Configure…"
+msgstr "Configurar…"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Overview"
+msgstr "Resumo"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Chat"
+msgstr "Conversa"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Sessions"
+msgstr "Sessões"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Scheduled jobs"
+msgstr "Agendamentos"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Usage"
+msgstr "Uso"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Activity"
+msgstr "Atividade"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Turn off"
+msgstr "Desligar"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Show anyway"
+msgstr "Mostrar mesmo assim"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Screen recordings will not be noticed. Turn privacy mode on before recording or sharing."
+msgstr "Gravações de tela não serão percebidas. Ligue o modo de privacidade antes de gravar ou compartilhar."
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Got it"
+msgstr "Entendi"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Hermes is waiting for an answer from you. Turn the mode off to see it and reply."
+msgstr "O Hermes espera uma resposta sua. Desligue o modo para ver e responder."
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Hermes keeps working normally."
+msgstr "O Hermes continua trabalhando normalmente."
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Drop to attach"
+msgstr "Solte para anexar"
+
+#: plasmoid/contents/ui/FullRepresentation.qml
+msgid "Nothing is sent to Hermes until you send the message."
+msgstr "Nada é enviado ao Hermes antes de você mandar a mensagem."
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "The clipboard could not be read"
+msgstr "Não foi possível ler a área de transferência"
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "There is no copied text, image or file"
+msgstr "Não há texto, imagem nem arquivo copiado"
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "The copied text is too large. Save it to a file and attach the file"
+msgstr "O texto copiado é grande demais. Salve-o num arquivo e anexe o arquivo"
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "The copied image could not be read"
+msgstr "Não foi possível ler a imagem copiada"
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "The copied image is larger than %1. Save it to a file and attach the file"
+msgstr "A imagem copiada passa de %1. Salve-a num arquivo e anexe o arquivo"
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "Invalid response from the helper service"
+msgstr "Resposta inválida do serviço auxiliar"
+
+#: plasmoid/contents/ui/HermesClient.qml
+msgid "Unknown error"
+msgstr "Erro desconhecido"
+
+#: plasmoid/contents/ui/HermesClient.qml
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "The helper service did not respond"
+msgstr "O serviço auxiliar não respondeu"
+
+#: plasmoid/contents/ui/main.qml
+msgid "Hermes is waiting for an answer from you"
+msgstr "O Hermes espera uma resposta sua"
+
+#: plasmoid/contents/ui/main.qml
+msgid "%1 task running"
+msgid_plural "%1 tasks running"
+msgstr[0] "%1 tarefa em execução"
+msgstr[1] "%1 tarefas em execução"
+
+#: plasmoid/contents/ui/main.qml
+msgid "Next: %1, %2"
+msgstr "Próxima: %1, %2"
+
+#: plasmoid/contents/ui/main.qml
+msgid "Attach files to the message"
+msgstr "Anexar arquivos à mensagem"
+
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Nothing to show in privacy mode"
+msgstr "Nada a mostrar no modo de privacidade"
+
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Nothing recorded yet"
+msgstr "Nada registrado ainda"
+
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Session"
+msgstr "Sessão"
+
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Reply in the widget"
+msgstr "Resposta no widget"
+
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Scheduled job failed"
+msgstr "Agendamento falhou"
+
+#: plasmoid/contents/ui/pages/ActivityPage.qml
+msgid "Channel"
+msgstr "Canal"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "New chat"
+msgstr "Nova conversa"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Chat messages"
+msgstr "Mensagens da conversa"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "No messages to show"
+msgstr "Nenhuma mensagem para mostrar"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Talk to Hermes"
+msgstr "Fale com o Hermes"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "To continue an older conversation, open it in Sessions."
+msgstr "Para continuar uma conversa antiga, abra-a em Sessões."
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+#: daemon/hermes_companion/chat.py
+msgid "Working…"
+msgstr "Trabalhando…"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Hermes asks for your approval"
+msgstr "O Hermes pede sua aprovação"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+#: daemon/hermes_companion/engine.py
+msgid "Hermes has a question"
+msgstr "O Hermes tem uma pergunta"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Allow once"
+msgstr "Permitir uma vez"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Allow in this chat"
+msgstr "Permitir nesta conversa"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Deny"
+msgstr "Negar"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Your answer"
+msgstr "Sua resposta"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Answer"
+msgstr "Responder"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Default model"
+msgstr "Modelo padrão"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Model to be confirmed"
+msgstr "Modelo a confirmar"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Model not reported"
+msgstr "Modelo não informado"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Chat model: %1. %2"
+msgstr "Modelo da conversa: %1. %2"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "This conversation no longer exists in Hermes"
+msgstr "Esta conversa não existe mais no Hermes"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "Change the model for this chat only"
+msgstr "Trocar o modelo só nesta conversa"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "This conversation is read-only here: the model is changed in its original channel"
+msgstr "Esta conversa é somente leitura aqui: o modelo é trocado no canal de origem"
+
+#: plasmoid/contents/ui/pages/ChatPage.qml
+msgid "server default: %1"
+msgstr "padrão do servidor: %1"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Attach files…"
+msgstr "Anexar arquivos…"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Include what was copied"
+msgstr "Incluir o que foi copiado"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Include what was copied: text goes along as context, without entering the message"
+msgstr "Incluir o que foi copiado: um texto vai junto como contexto, sem entrar na mensagem"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Start a new chat"
+msgstr "Comece uma nova conversa"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Read-only conversation"
+msgstr "Conversa somente leitura"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Waiting for the real-time connection…"
+msgstr "Aguardando a conexão em tempo real…"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Continue “%1”…"
+msgstr "Continuar “%1”…"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Message Hermes…"
+msgstr "Mensagem para o Hermes…"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Message to Hermes"
+msgstr "Mensagem para o Hermes"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Stop"
+msgstr "Interromper"
+
+#: plasmoid/contents/ui/pages/Composer.qml
+msgid "Send"
+msgstr "Enviar"
+
+#: plasmoid/contents/ui/pages/CronPage.qml
+msgid "No scheduled jobs"
+msgstr "Nenhum agendamento"
+
+#: plasmoid/contents/ui/pages/CronPage.qml
+msgid "paused"
+msgstr "pausado"
+
+#: plasmoid/contents/ui/pages/CronPage.qml
+msgid "No runs recorded"
+msgstr "Nenhuma execução registrada"
+
+#: plasmoid/contents/ui/pages/CronPage.qml
+msgid "Ran"
+msgstr "Executada"
+
+#: plasmoid/contents/ui/pages/CronPage.qml
+msgid "took %1 s"
+msgstr "%1 s de duração"
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "%1 character"
+msgid_plural "%1 characters"
+msgstr[0] "%1 caractere"
+msgstr[1] "%1 caracteres"
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "Remove %1"
+msgstr "Remover %1"
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "Remove"
+msgstr "Remover"
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "“%1” seems to contain passwords or keys. Check it before sending."
+msgstr "“%1” parece conter senhas ou chaves. Confira antes de enviar."
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "%1 items seem to contain passwords or keys. Check them before sending."
+msgstr "%1 itens parecem conter senhas ou chaves. Confira antes de enviar."
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "Sending attachments… %1%"
+msgstr "Enviando anexos… %1%"
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "Sending the attachments"
+msgstr "Envio dos anexos"
+
+#: plasmoid/contents/ui/pages/DraftItems.qml
+msgid "Cancel sending"
+msgstr "Cancelar envio"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Back to the chat"
+msgstr "Voltar à conversa"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Model for this chat"
+msgstr "Modelo desta conversa"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "The change applies to this chat only. New ones, channels and scheduled jobs stay on the server default: %1."
+msgstr "A troca vale só para esta conversa. As novas, os canais e os agendamentos continuam no padrão do servidor: %1."
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "The change applies to this chat only. New ones, channels and scheduled jobs stay on the server default."
+msgstr "A troca vale só para esta conversa. As novas, os canais e os agendamentos continuam no padrão do servidor."
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Asking Hermes to use %1…"
+msgstr "Pedindo ao Hermes para usar %1…"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Try again"
+msgstr "Tentar de novo"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Search model or provider…"
+msgstr "Buscar modelo ou provedor…"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Search model or provider"
+msgstr "Buscar modelo ou provedor"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Reading the available models…"
+msgstr "Lendo os modelos disponíveis…"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "No model found"
+msgstr "Nenhum modelo encontrado"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Hermes has no other models available"
+msgstr "O Hermes não tem outros modelos disponíveis"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "in use"
+msgstr "em uso"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Hermes asks for your confirmation to use %1"
+msgstr "O Hermes pede sua confirmação para usar %1"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Notice from Hermes"
+msgstr "Aviso do Hermes"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Nothing has changed yet. If you confirm, the model applies to this chat from the next message on."
+msgstr "Nada mudou ainda. Se você confirmar, o modelo passa a valer nesta conversa a partir da próxima mensagem."
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Do not change"
+msgstr "Não trocar"
+
+#: plasmoid/contents/ui/pages/ModelPicker.qml
+msgid "Use anyway"
+msgstr "Usar mesmo assim"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Memory (%1)"
+msgstr "Memória (%1)"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Memory"
+msgstr "Memória"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Server disk"
+msgstr "Disco do servidor"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "%1% used"
+msgstr "%1% usado"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Server RAM"
+msgstr "RAM do servidor"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Services"
+msgstr "Serviços"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Nothing running right now"
+msgstr "Nada em execução agora"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Available when the real-time connection returns"
+msgstr "Disponível quando a conexão em tempo real voltar"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Upcoming jobs"
+msgstr "Próximos agendamentos"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "No active scheduled jobs"
+msgstr "Nenhum agendamento ativo"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Last: %1, %2"
+msgstr "Última: %1, %2"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Recent sessions"
+msgstr "Sessões recentes"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "Usage in the last day"
+msgid_plural "Usage in the last %1 days"
+msgstr[0] "Uso no último dia"
+msgstr[1] "Uso nos últimos %1 dias"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid "%1 tokens · cost %2"
+msgstr "%1 tokens · custo %2"
+
+#: plasmoid/contents/ui/pages/OverviewPage.qml
+msgid " (estimated)"
+msgstr " (estimado)"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+msgid "Search conversations…"
+msgstr "Buscar nas conversas…"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+msgid "Search conversations"
+msgstr "Buscar nas conversas"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+msgid "Searching…"
+msgstr "Buscando…"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+msgid "No sessions yet"
+msgstr "Nenhuma sessão ainda"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+#: daemon/hermes_companion/runner.py
+msgid "No conversation found"
+msgstr "Nenhuma conversa encontrada"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+#: daemon/hermes_companion/runner.py
+msgid "read-only"
+msgstr "somente leitura"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+msgid "%1 message"
+msgid_plural "%1 messages"
+msgstr[0] "%1 mensagem"
+msgstr[1] "%1 mensagens"
+
+#: plasmoid/contents/ui/pages/SessionsPage.qml
+msgid "%1 tokens"
+msgstr "%1 tokens"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Connect to your Hermes"
+msgstr "Conecte ao seu Hermes"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Sign in to Hermes"
+msgstr "Entre no Hermes"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Check the address"
+msgstr "Verifique o endereço"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+#: daemon/hermes_companion/engine.py
+msgid "The Gateway is starting"
+msgstr "O Gateway está iniciando"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "The widget needs its helper service, which is installed separately. Details: %1"
+msgstr "O widget precisa do serviço auxiliar, que é instalado à parte. Detalhe: %1"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Enter the Hermes address, for example the one in your Tailscale network."
+msgstr "Informe o endereço do Hermes, por exemplo o da sua rede Tailscale."
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Finish signing in on the page that opened in your browser."
+msgstr "Conclua o login na página que abriu no navegador."
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Signing in happens in the browser, on the page of Hermes itself."
+msgstr "O login acontece no navegador, na página do próprio Hermes."
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Open again"
+msgstr "Abrir de novo"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "Try now"
+msgstr "Tentar agora"
+
+#: plasmoid/contents/ui/pages/SetupPage.qml
+msgid "How to install it"
+msgstr "Como instalar"
+
+#: plasmoid/contents/ui/pages/UsageChart.qml
+msgid "Tokens per day. Peak: %1"
+msgstr "Tokens por dia. Pico: %1"
+
+#: plasmoid/contents/ui/pages/UsageChart.qml
+msgid "today"
+msgstr "hoje"
+
+#: plasmoid/contents/ui/pages/UsageChart.qml
+msgid "%1: %2 tokens, cost %3"
+msgstr "%1: %2 tokens, custo %3"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "No usage data"
+msgstr "Sem dados de uso"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Tokens"
+msgstr "Tokens"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Estimated cost"
+msgstr "Custo estimado"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Cost"
+msgstr "Custo"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Calls"
+msgstr "Chamadas"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "By model"
+msgstr "Por modelo"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Unknown model"
+msgstr "Modelo desconhecido"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "%1 input · %2 output"
+msgstr "%1 de entrada · %2 de saída"
+
+#: plasmoid/contents/ui/pages/UsagePage.qml
+msgid "Period: %1 days. “n/a” means that Hermes does not know the price of the model, for example with subscriptions."
+msgstr "Período: %1 dias. “n/d” indica que o Hermes não sabe o preço do modelo, por exemplo em assinaturas."
+
+#: daemon/hermes_companion/attach.py
+msgid "Only files on this computer can be attached"
+msgstr "Só arquivos deste computador podem ser anexados"
+
+#: daemon/hermes_companion/attach.py
+msgid "The clipboard does not hold a PNG, JPEG, GIF or WebP image"
+msgstr "A área de transferência não tem uma imagem PNG, JPEG, GIF ou WebP"
+
+#: daemon/hermes_companion/attach.py
+msgid "There is no copied text"
+msgstr "Não há texto copiado"
+
+#: daemon/hermes_companion/attach.py
+msgid "{name}: over the limit of {limit} for images"
+msgstr "{name}: passa do limite de {limit} para imagens"
+
+#: daemon/hermes_companion/attach.py
+msgid "{name}: over the limit of {limit} for files"
+msgstr "{name}: passa do limite de {limit} para arquivos"
+
+#: daemon/hermes_companion/attach.py
+msgid "the link points to a file that does not exist"
+msgstr "o link aponta para um arquivo que não existe"
+
+#: daemon/hermes_companion/attach.py
+msgid "attachment"
+msgstr "anexo"
+
+#: daemon/hermes_companion/attach.py
+msgid "The copied image is larger than {limit}. Save it to a file and attach the file"
+msgstr "A imagem copiada passa de {limit}. Salve-a num arquivo e anexe o arquivo"
+
+#: daemon/hermes_companion/attach.py
+msgid "The copied text has {size} characters, and the limit is {limit}. Save it to a file and attach the file"
+msgstr "O texto copiado tem {size} caracteres, e o limite é {limit}. Salve-o num arquivo e anexe o arquivo"
+
+#: daemon/hermes_companion/attach.py
+msgid "it could not be opened"
+msgstr "não foi possível abrir"
+
+#: daemon/hermes_companion/attach.py
+msgid "{name}: only regular files can be attached, not folders or devices"
+msgstr "{name}: só arquivos comuns podem ser anexados, não pastas nem dispositivos"
+
+#: daemon/hermes_companion/attach.py
+msgid "{name}: the file is empty"
+msgstr "{name}: o arquivo está vazio"
+
+#: daemon/hermes_companion/attach.py
+msgid "image"
+msgstr "imagem"
+
+#: daemon/hermes_companion/attach.py
+msgid "The copied image could not be stored: {reason}"
+msgstr "Não foi possível guardar a imagem copiada: {reason}"
+
+#: daemon/hermes_companion/attach.py
+msgid "{name}: the file changed while it was being sent. Try again"
+msgstr "{name}: o arquivo mudou durante o envio. Tente de novo"
+
+#: daemon/hermes_companion/attach.py
+#: daemon/hermes_companion/engine.py
+msgid "The limit is {limit} attachments per message"
+msgstr "O limite é de {limit} anexos por mensagem"
+
+#: daemon/hermes_companion/attach.py
+msgid "{name}: the file could not be read"
+msgstr "{name}: a leitura do arquivo falhou"
+
+#: daemon/hermes_companion/attach.py
+msgid "the file no longer exists"
+msgstr "o arquivo não existe mais"
+
+#: daemon/hermes_companion/attach.py
+msgid "no permission to read it"
+msgstr "sem permissão de leitura"
+
+#: daemon/hermes_companion/auth.py
+#: daemon/hermes_companion/engine.py
+msgid "Login expired"
+msgstr "Login expirado"
+
+#: daemon/hermes_companion/auth.py
+msgid "Signing in was not finished within 5 minutes"
+msgstr "O login não foi concluído em 5 minutos"
+
+#: daemon/hermes_companion/auth.py
+msgid "Unexpected login response"
+msgstr "Resposta de login inesperada"
+
+#: daemon/hermes_companion/auth.py
+msgid "Signed in"
+msgstr "Login recebido"
+
+#: daemon/hermes_companion/auth.py
+msgid "You can close this tab and go back to the widget."
+msgstr "Pode fechar esta aba e voltar ao widget."
+
+#: daemon/hermes_companion/auth.py
+msgid "Invalid request"
+msgstr "Pedido inválido"
+
+#: daemon/hermes_companion/auth.py
+msgid "Start signing in again from the widget."
+msgstr "Recomece o login pelo widget."
+
+#: daemon/hermes_companion/capture.py
+msgid "the pw-dump program is not installed"
+msgstr "o programa pw-dump não está instalado"
+
+#: daemon/hermes_companion/capture.py
+msgid "PipeWire did not respond"
+msgstr "o PipeWire não respondeu"
+
+#: daemon/hermes_companion/capture.py
+msgid "unexpected response from pw-dump"
+msgstr "resposta inesperada do pw-dump"
+
+#: daemon/hermes_companion/capture.py
+msgid "the connection to PipeWire was lost"
+msgstr "a conexão com o PipeWire caiu"
+
+#: daemon/hermes_companion/chat.py
+msgid "Connection lost; the message will be confirmed after reconnecting…"
+msgstr "Conexão perdida; confirmando o envio ao reconectar…"
+
+#: daemon/hermes_companion/chat.py
+msgid "Hermes can no longer find this conversation. It may have been deleted. Start a new one to continue"
+msgstr "O Hermes não encontra mais esta conversa. Ela pode ter sido apagada. Comece uma nova para continuar"
+
+#: daemon/hermes_companion/chat.py
+msgid "Attachments"
+msgstr "Anexos"
+
+#: daemon/hermes_companion/chat.py
+#: daemon/hermes_companion/engine.py
+msgid "No real-time connection to Hermes"
+msgstr "Sem conexão em tempo real com o Hermes"
+
+#: daemon/hermes_companion/chat.py
+msgid "The conversation changed while the request was being made. Try again"
+msgstr "A conversa mudou enquanto o pedido era feito. Tente de novo"
+
+#: daemon/hermes_companion/chat.py
+msgid "The conversation is busy. Try again in a moment"
+msgstr "A conversa está ocupada. Tente de novo em instantes"
+
+#: daemon/hermes_companion/chat.py
+msgid "This login does not have permission"
+msgstr "Este login não tem permissão"
+
+#: daemon/hermes_companion/chat.py
+msgid "This conversation no longer exists on the server"
+msgstr "Esta conversa não existe mais no servidor"
+
+#: daemon/hermes_companion/chat.py
+msgid "This Hermes cannot change the model from the widget. Update it"
+msgstr "Este Hermes não troca o modelo pelo widget. Atualize-o"
+
+#: daemon/hermes_companion/chat.py
+msgid "Reply interrupted"
+msgstr "Resposta interrompida"
+
+#: daemon/hermes_companion/chat.py
+#: daemon/hermes_companion/engine.py
+msgid "Wait for the current reply or stop it"
+msgstr "Aguarde a resposta atual ou interrompa-a"
+
+#: daemon/hermes_companion/chat.py
+msgid "Sending…"
+msgstr "Enviando…"
+
+#: daemon/hermes_companion/chat.py
+msgid "Queued…"
+msgstr "Na fila…"
+
+#: daemon/hermes_companion/chat.py
+#: daemon/hermes_companion/engine.py
+msgid "Wait for the current reply before changing the model"
+msgstr "Aguarde a resposta atual para trocar o modelo"
+
+#: daemon/hermes_companion/chat.py
+msgid "Response from Hermes: {detail}"
+msgstr "Resposta do Hermes: {detail}"
+
+#: daemon/hermes_companion/chat.py
+msgid "This question was already closed"
+msgstr "Esta pergunta já foi encerrada"
+
+#: daemon/hermes_companion/chat.py
+msgid "Replying…"
+msgstr "Respondendo…"
+
+#: daemon/hermes_companion/chat.py
+#: daemon/hermes_companion/engine.py
+msgid "This conversation is read-only here"
+msgstr "Esta conversa é somente leitura aqui"
+
+#: daemon/hermes_companion/chat.py
+#: daemon/hermes_companion/engine.py
+msgid "No real-time connection to Hermes. Nothing was sent"
+msgstr "Sem conexão em tempo real com o Hermes. Nada foi enviado"
+
+#: daemon/hermes_companion/chat.py
+msgid "Hermes did not confirm the change in time. The model shown was just read again"
+msgstr "O Hermes não confirmou a troca a tempo. O modelo mostrado foi relido agora"
+
+#: daemon/hermes_companion/chat.py
+msgid "Invalid answer"
+msgstr "Resposta inválida"
+
+#: daemon/hermes_companion/chat.py
+msgid "Thinking…"
+msgstr "Pensando…"
+
+#: daemon/hermes_companion/chat.py
+msgid "The chat was closed before Hermes confirmed the change"
+msgstr "A conversa foi fechada antes de o Hermes confirmar a troca"
+
+#: daemon/hermes_companion/chat.py
+msgid "The model was not changed. {reason}"
+msgstr "O modelo não foi trocado. {reason}"
+
+#: daemon/hermes_companion/chat.py
+msgid "The connection was lost before Hermes confirmed the change. The model in use will be read again after reconnecting"
+msgstr "A conexão caiu antes de o Hermes confirmar a troca. O modelo em uso será relido ao reconectar"
+
+#: daemon/hermes_companion/chat.py
+msgid "The turn ended with an error"
+msgstr "O turno terminou com erro"
+
+#: daemon/hermes_companion/chat.py
+msgid "tool"
+msgstr "ferramenta"
+
+#: daemon/hermes_companion/chat.py
+msgid "Hermes did not change the model to {model}"
+msgstr "O Hermes não trocou o modelo para {model}"
+
+#: daemon/hermes_companion/chat.py
+msgid "Session error"
+msgstr "Erro na sessão"
+
+#: daemon/hermes_companion/config.py
+msgid "Unknown option: {key}"
+msgstr "Opção desconhecida: {key}"
+
+#: daemon/hermes_companion/config.py
+msgid "{key} must be true or false"
+msgstr "{key} deve ser verdadeiro ou falso"
+
+#: daemon/hermes_companion/config.py
+msgid "{key} must be a number"
+msgstr "{key} deve ser um número"
+
+#: daemon/hermes_companion/delivery.py
+msgid "See the attachment."
+msgstr "Veja o anexo."
+
+#: daemon/hermes_companion/delivery.py
+msgid "See the attachments."
+msgstr "Veja os anexos."
+
+#: daemon/hermes_companion/delivery.py
+msgid "{name}: Hermes did not confirm the attachment"
+msgstr "{name}: o Hermes não confirmou o anexo"
+
+#: daemon/hermes_companion/engine.py
+#: daemon/hermes_companion/runner.py
+msgid "Question not sent to Hermes"
+msgstr "Pergunta não enviada ao Hermes"
+
+#: daemon/hermes_companion/engine.py
+msgid "Turn privacy mode off to change the address"
+msgstr "Desative o modo de privacidade para mudar o endereço"
+
+#: daemon/hermes_companion/engine.py
+msgid "Connection to Hermes restored"
+msgstr "Conexão com o Hermes restabelecida"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes Gateway stopped"
+msgstr "Gateway do Hermes parado"
+
+#: daemon/hermes_companion/engine.py
+msgid "Gateway stopped"
+msgstr "Gateway parado"
+
+#: daemon/hermes_companion/engine.py
+#: daemon/hermes_companion/ws.py
+msgid "No real-time connection"
+msgstr "Sem conexão em tempo real"
+
+#: daemon/hermes_companion/engine.py
+msgid "Reply received"
+msgstr "Resposta recebida"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes asks for approval"
+msgstr "Hermes pede aprovação"
+
+#: daemon/hermes_companion/engine.py
+msgid "Turn privacy mode off to see it and reply"
+msgstr "Desative o modo de privacidade para ver e responder"
+
+#: daemon/hermes_companion/engine.py
+msgid "Sign in to Hermes before sending messages"
+msgstr "Entre no Hermes antes de enviar mensagens"
+
+#: daemon/hermes_companion/engine.py
+msgid "A message is being sent. Wait or cancel it"
+msgstr "Há um envio em andamento. Aguarde ou cancele-o"
+
+#: daemon/hermes_companion/engine.py
+msgid "Turn privacy mode off to use attachments"
+msgstr "Desative o modo de privacidade para usar anexos"
+
+#: daemon/hermes_companion/engine.py
+msgid "The message was already sent. Stop the reply if you want"
+msgstr "A mensagem já foi enviada. Interrompa a resposta, se quiser"
+
+#: daemon/hermes_companion/engine.py
+msgid "Sending cancelled"
+msgstr "Envio cancelado"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes refused the message"
+msgstr "O Hermes recusou a mensagem"
+
+#: daemon/hermes_companion/engine.py
+#: daemon/hermes_companion/runner.py
+msgid "Hermes is not configured"
+msgstr "Hermes não configurado"
+
+#: daemon/hermes_companion/engine.py
+msgid "Turn privacy mode off to see and change the model"
+msgstr "Desative o modo de privacidade para ver e trocar o modelo"
+
+#: daemon/hermes_companion/engine.py
+msgid "This conversation is read-only here. Change the model in its original channel"
+msgstr "Esta conversa é somente leitura aqui. Troque o modelo no canal de origem"
+
+#: daemon/hermes_companion/engine.py
+msgid "No real-time connection to Hermes. The model cannot be changed now"
+msgstr "Sem conexão em tempo real com o Hermes. O modelo não pode ser trocado agora"
+
+#: daemon/hermes_companion/engine.py
+msgid "The Hermes address changed"
+msgstr "O endereço do Hermes mudou"
+
+#: daemon/hermes_companion/engine.py
+msgid "This model is no longer in the list. Open the list again"
+msgstr "Este modelo não está mais na lista. Abra a lista de novo"
+
+#: daemon/hermes_companion/engine.py
+msgid "This confirmation is no longer valid. Choose the model again"
+msgstr "Esta confirmação não vale mais. Escolha o modelo de novo"
+
+#: daemon/hermes_companion/engine.py
+msgid "A model change is already in progress"
+msgstr "Uma troca de modelo já está em andamento"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes will apply the change when the current reply ends"
+msgstr "O Hermes aplicará a troca quando a resposta atual terminar"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes did not change the model"
+msgstr "O Hermes não trocou o modelo"
+
+#: daemon/hermes_companion/engine.py
+msgid "Set the Hermes address first"
+msgstr "Configure o endereço do Hermes primeiro"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes is back"
+msgstr "Hermes voltou"
+
+#: daemon/hermes_companion/engine.py
+msgid "The connection was restored."
+msgstr "A conexão foi restabelecida."
+
+#: daemon/hermes_companion/engine.py
+msgid "Gateway running"
+msgstr "Gateway em execução"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes login expired"
+msgstr "Login do Hermes expirado"
+
+#: daemon/hermes_companion/engine.py
+msgid "Open the widget to sign in again."
+msgstr "Abra o widget para entrar de novo."
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes replied"
+msgstr "Hermes respondeu"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes: error in the reply"
+msgstr "Hermes: erro na resposta"
+
+#: daemon/hermes_companion/engine.py
+msgid "Sign in to Hermes from the widget"
+msgstr "Entre no Hermes pelo widget"
+
+#: daemon/hermes_companion/engine.py
+msgid "Message not sent to Hermes"
+msgstr "Mensagem não enviada ao Hermes"
+
+#: daemon/hermes_companion/engine.py
+msgid "No connection to Hermes"
+msgstr "Sem conexão com o Hermes"
+
+#: daemon/hermes_companion/engine.py
+msgid "Turn privacy mode off to see the notice from Hermes and choose again"
+msgstr "Desative o modo de privacidade para ver o aviso do Hermes e escolher de novo"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes asked for a confirmation that this widget cannot show"
+msgstr "O Hermes pediu uma confirmação que este widget não sabe mostrar"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes applied {model} through the provider {used}, not through {asked}"
+msgstr "O Hermes aplicou {model} pelo provedor {used}, e não por {asked}"
+
+#: daemon/hermes_companion/engine.py
+msgid "Enter the Hermes address in the widget settings"
+msgstr "Informe o endereço do Hermes nas configurações do widget"
+
+#: daemon/hermes_companion/engine.py
+msgid "Check the Hermes address in the widget settings"
+msgstr "Confira o endereço do Hermes nas configurações do widget"
+
+#: daemon/hermes_companion/engine.py
+msgid "The chat in the widget changed"
+msgstr "A conversa do widget mudou"
+
+#: daemon/hermes_companion/engine.py
+msgid "Conversation not opened"
+msgstr "Conversa não aberta"
+
+#: daemon/hermes_companion/engine.py
+msgid "The connection was lost and did not return. If Hermes finished, the reply is in Sessions"
+msgstr "A conexão caiu e não voltou. Se o Hermes terminou, a resposta está em Sessões"
+
+#: daemon/hermes_companion/engine.py
+msgid "Status: {state}"
+msgstr "Estado: {state}"
+
+#: daemon/hermes_companion/engine.py
+msgid "Hermes unreachable: {reason}"
+msgstr "Hermes inacessível: {reason}"
+
+#: daemon/hermes_companion/engine.py
+msgid "Nothing was sent. {reason}"
+msgstr "Nada foi enviado. {reason}"
+
+#: daemon/hermes_companion/engine.py
+#: daemon/hermes_companion/service.py
+msgid "Internal error: {kind}"
+msgstr "Erro interno: {kind}"
+
+#: daemon/hermes_companion/engine.py
+msgid "This Hermes does not report the available models. Update it"
+msgstr "Este Hermes não informa os modelos disponíveis. Atualize-o"
+
+#: daemon/hermes_companion/engine.py
+msgid "Too many questions are waiting for an answer. Wait for one to finish"
+msgstr "Há perguntas demais sem resposta. Aguarde uma terminar"
+
+#: daemon/hermes_companion/engine.py
+msgid "{reason}.\n\nYour question: {question}"
+msgstr "{reason}.\n\nSua pergunta: {question}"
+
+#: daemon/hermes_companion/engine.py
+msgid "(and {count} more)"
+msgstr "(e mais {count})"
+
+#: daemon/hermes_companion/engine.py
+msgid "{reason}. The text and the attachments are still in the widget."
+msgstr "{reason}. O texto e os anexos continuam no widget."
+
+#: daemon/hermes_companion/engine.py
+msgid "This Hermes cannot search sessions"
+msgstr "Este Hermes não tem busca nas sessões"
+
+#: daemon/hermes_companion/engine.py
+#: daemon/hermes_companion/ws.py
+msgid "Hermes did not respond in time"
+msgstr "O Hermes não respondeu a tempo"
+
+#: daemon/hermes_companion/engine.py
+msgid "{channel}: channel with a problem"
+msgstr "{channel}: canal com problema"
+
+#: daemon/hermes_companion/engine.py
+msgid "{channel} is back to normal"
+msgstr "{channel} normalizado"
+
+#: daemon/hermes_companion/engine.py
+#: daemon/hermes_companion/hermes.py
+msgid "Untitled"
+msgstr "Sem título"
+
+#: daemon/hermes_companion/hermes.py
+msgid "custom"
+msgstr "personalizado"
+
+#: daemon/hermes_companion/hermes.py
+msgid "The usage limit of this account was reached"
+msgstr "O limite de uso desta conta foi atingido"
+
+#: daemon/hermes_companion/hermes.py
+msgid "Hermes did not confirm that it received the attachment"
+msgstr "O Hermes não confirmou o recebimento do anexo"
+
+#: daemon/hermes_companion/hermes.py
+msgid "Unnamed"
+msgstr "Sem nome"
+
+#: daemon/hermes_companion/hermes.py
+msgid "This Hermes does not accept images. Update it"
+msgstr "Este Hermes não recebe imagens. Atualize-o"
+
+#: daemon/hermes_companion/hermes.py
+msgid "{name}: the server refused the file because it is too large"
+msgstr "{name}: o servidor recusou o arquivo por ser grande demais"
+
+#: daemon/hermes_companion/net.py
+msgid "Invalid TLS certificate"
+msgstr "Certificado TLS inválido"
+
+#: daemon/hermes_companion/net.py
+msgid "The response timed out"
+msgstr "Tempo de resposta esgotado"
+
+#: daemon/hermes_companion/net.py
+msgid "Connection refused: is Hermes running?"
+msgstr "Conexão recusada: o Hermes está em execução?"
+
+#: daemon/hermes_companion/net.py
+msgid "Response too large"
+msgstr "Resposta grande demais"
+
+#: daemon/hermes_companion/net.py
+msgid "The server redirected the request. Check the configured address"
+msgstr "O servidor redirecionou a requisição. Confira o endereço configurado"
+
+#: daemon/hermes_companion/net.py
+msgid "Enter the full address, starting with http:// or https://"
+msgstr "Informe o endereço completo, começando com http:// ou https://"
+
+#: daemon/hermes_companion/net.py
+msgid "Use an http:// or https:// address"
+msgstr "Use um endereço http:// ou https://"
+
+#: daemon/hermes_companion/net.py
+msgid "Do not put a user name or password in the address"
+msgstr "Não coloque usuário ou senha no endereço"
+
+#: daemon/hermes_companion/net.py
+msgid "The address cannot have parameters"
+msgstr "O endereço não pode ter parâmetros"
+
+#: daemon/hermes_companion/net.py
+msgid "Invalid address"
+msgstr "Endereço inválido"
+
+#: daemon/hermes_companion/net.py
+msgid "HTTP without TLS is only accepted on a private network or Tailscale. Use https://"
+msgstr "HTTP sem TLS só é aceito em rede privada ou Tailscale. Use https://"
+
+#: daemon/hermes_companion/net.py
+msgid "The response is not JSON. Is this really the Hermes address?"
+msgstr "A resposta não é JSON. O endereço é mesmo o do Hermes?"
+
+#: daemon/hermes_companion/net.py
+msgid "Could not resolve {host}"
+msgstr "Não foi possível resolver {host}"
+
+#: daemon/hermes_companion/notify.py
+msgid "Task failed"
+msgstr "Tarefa falhou"
+
+#: daemon/hermes_companion/notify.py
+msgid "Task completed"
+msgstr "Tarefa concluída"
+
+#: daemon/hermes_companion/privacy.py
+msgid "Details hidden by privacy mode."
+msgstr "Detalhes ocultos pelo modo de privacidade."
+
+#: daemon/hermes_companion/privacy.py
+msgid "Hermes needs your attention"
+msgstr "O Hermes precisa da sua atenção"
+
+#: daemon/hermes_companion/privacy.py
+msgid "News from Hermes"
+msgstr "Novidade no Hermes"
+
+#: daemon/hermes_companion/runner.py
+msgid "Hermes unreachable: try to send"
+msgstr "Hermes inacessível: tentar enviar"
+
+#: daemon/hermes_companion/runner.py
+msgid "Announces the reply"
+msgstr "Avisa a resposta"
+
+#: daemon/hermes_companion/runner.py
+msgid "Not signed in to Hermes"
+msgstr "Hermes sem login"
+
+#: daemon/hermes_companion/runner.py
+msgid "Nothing will be sent"
+msgstr "Nada será enviado"
+
+#: daemon/hermes_companion/runner.py
+msgid "Ask in a new chat"
+msgstr "Perguntar em conversa nova"
+
+#: daemon/hermes_companion/runner.py
+msgid "Search Hermes sessions"
+msgstr "Buscar nas sessões do Hermes"
+
+#: daemon/hermes_companion/runner.py
+msgid "Search in Hermes sessions"
+msgstr "Busca nas sessões do Hermes"
+
+#: daemon/hermes_companion/runner.py
+msgid "Hermes configuration error"
+msgstr "Erro na configuração do Hermes"
+
+#: daemon/hermes_companion/runner.py
+msgid "New chat: {question}"
+msgstr "Conversa nova: {question}"
+
+#: daemon/hermes_companion/runner.py
+msgid "Continue the chat open in the widget"
+msgstr "Continuar a conversa aberta no widget"
+
+#: daemon/hermes_companion/runner.py
+msgid "Continue “{title}”: {question}"
+msgstr "Continuar “{title}”: {question}"
+
+#: daemon/hermes_companion/runner.py
+msgid "Type at least {count} letters of what you are looking for"
+msgstr "Digite ao menos {count} letras do que procura"
+
+#: daemon/hermes_companion/runner.py
+msgid "Sessions hidden by privacy mode"
+msgstr "Sessões ocultas pelo modo de privacidade"
+
+#: daemon/hermes_companion/runner.py
+msgid "Turn the mode off to search"
+msgstr "Desligue o modo para buscar"
+
+#: daemon/hermes_companion/runner.py
+msgid "The sessions were not searched"
+msgstr "A busca nas sessões não foi feita"
+
+#: daemon/hermes_companion/runner.py
+msgid "The service restarted while KRunner was open. Open KRunner again: the question is in its history."
+msgstr "O serviço reiniciou enquanto o KRunner estava aberto. Abra o KRunner de novo: a pergunta está no histórico dele."
+
+#: daemon/hermes_companion/runner.py
+msgid "current chat"
+msgstr "conversa atual"
+
+#: daemon/hermes_companion/service.py
+msgid "Conversation ready in Hermes Companion"
+msgstr "Conversa pronta no Hermes Companion"
+
+#: daemon/hermes_companion/service.py
+msgid "Add the widget to the panel or to the desktop to see it."
+msgstr "Adicione o widget ao painel ou à área de trabalho para vê-la."
+
+#: daemon/hermes_companion/service.py
+msgid "Open conversation"
+msgstr "Abrir conversa"
+
+#: daemon/hermes_companion/service.py
+msgid "Invalid configuration"
+msgstr "Configuração inválida"
+
+#: daemon/hermes_companion/service.py
+msgid "Invalid file list"
+msgstr "Lista de arquivos inválida"
+
+#: daemon/hermes_companion/shortcut.py
+msgid "Toggle privacy mode"
+msgstr "Alternar o modo de privacidade"
+
+#: daemon/hermes_companion/wallet.py
+msgid "KWallet is disabled"
+msgstr "KWallet desativado"
+
+#: daemon/hermes_companion/wallet.py
+msgid "The wallet was not opened"
+msgstr "Carteira não foi aberta"
+
+#: daemon/hermes_companion/ws.py
+msgid "Connection lost"
+msgstr "Conexão perdida"
+
+#: daemon/hermes_companion/ws.py
+msgid "Error in Hermes"
+msgstr "Erro no Hermes"

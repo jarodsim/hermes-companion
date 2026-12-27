@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Jarod Cavalcante" }],
+        "BugReportUrl": "https://github.com/jarodsim/hermes-companion/issues",
+        "Category": "Online Services",
+        "Description": "Monitor and talk to a remote Hermes Agent",
+        "Description[pt_BR]": "Acompanhe e converse com um Hermes Agent remoto",
+        "EnabledByDefault": true,
+        "Icon": "dialog-messages",
+        "Id": "io.github.jarodsim.hermescompanion",
+        "License": "MIT",
+        "Name": "Hermes Companion",
+        "Version": "0.5.0",
+        "Website": "https://github.com/jarodsim/hermes-companion"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

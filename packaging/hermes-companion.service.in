@@ -1,0 +1,29 @@
+[Unit]
+Description=Hermes Companion: helper service of the KDE Plasma widget
+PartOf=graphical-session.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+# No [Install] on purpose: D-Bus starts it when the widget appears, and it exits by itself later.
+[Service]
+Type=dbus
+BusName=io.github.jarodsim.hermescompanion.Daemon
+Environment=PYTHONPATH=@LIB@
+ExecStart=/usr/bin/python3 -s -m hermes_companion
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+
+MemoryMax=200M
+TasksMax=64
+UMask=0077
+NoNewPrivileges=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+RestrictNamespaces=yes
+# AF_NETLINK: name resolution queries the network interfaces.
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM

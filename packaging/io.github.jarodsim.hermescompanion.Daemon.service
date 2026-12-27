@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=io.github.jarodsim.hermescompanion.Daemon
+Exec=/bin/false
+SystemdService=hermes-companion.service

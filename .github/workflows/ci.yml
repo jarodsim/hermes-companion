@@ -1,0 +1,63 @@
+# Tests every push and pull request. On main, publishes the version if it is dated in CHANGELOG.md and not published yet.
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # A pull request from a branch of this repository was already tested by its push.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+    # The service needs websockets 13 or newer, which Ubuntu 24.04 does not have.
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the packages that the tests use
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends python3-dbus python3-gi python3-websockets dbus-daemon kpackagetool6
+      - name: Test
+        run: ./scripts/test.sh
+      - name: Create the packages
+        run: ./scripts/package.sh
+
+  release:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    # Two pushes in a row must not publish the same version at the same time.
+    concurrency: release
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Publish the version, if it is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(sed -n 's/^__version__ = "\(.*\)"/\1/p' daemon/hermes_companion/__init__.py)"
+          if ! ./scripts/release.sh --notes > "$RUNNER_TEMP/notes.md"; then
+            echo "::notice::Nothing to publish: the latest entry of CHANGELOG.md is not a dated $version"
+            exit 0
+          fi
+          published="$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName --jq '.[].tagName')"
+          if grep -qxF "v$version" <<< "$published"; then
+            echo "::notice::Nothing to publish: v$version already exists"
+            exit 0
+          fi
+          ./scripts/package.sh
+          cd dist
+          sha256sum -- * > SHA256SUMS
+          gh release create "v$version" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Hermes Companion $version" --notes-file "$RUNNER_TEMP/notes.md" -- *

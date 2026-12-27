@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Service
+Name=Hermes Companion
+Comment=Ask Hermes and search its sessions
+Comment[pt_BR]=Pergunta ao Hermes e busca nas sessões dele
+Icon=dialog-messages
+X-KDE-PluginInfo-Name=io.github.jarodsim.hermescompanion
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=DBus
+X-Plasma-DBusRunner-Service=io.github.jarodsim.hermescompanion.Daemon
+X-Plasma-DBusRunner-Path=/io/github/jarodsim/hermescompanion/Runner
+X-Plasma-Request-Actions-Once=true
+# Without the prefix KRunner does not even call the service, and so does not activate it. Same as PREFIX in runner.py.
+X-Plasma-Runner-Match-Regex=(?i)^hermes\\s+(?=\\S)
+X-Plasma-Runner-Min-Letter-Count=8
+X-Plasma-Runner-Syntaxes=hermes :q:,hermes sessions :q:
+X-Plasma-Runner-Syntax-Descriptions=Sends a question to Hermes. The reply arrives as a notification.,Searches the Hermes sessions and opens the chosen one in the widget.
+X-Plasma-Runner-Syntax-Descriptions[pt_BR]=Envia uma pergunta ao Hermes. A resposta chega por notificação.,Busca nas sessões do Hermes e abre a escolhida no widget.
