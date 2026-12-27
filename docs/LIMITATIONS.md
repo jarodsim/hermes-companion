@@ -176,9 +176,3 @@ is the model of the Linux desktop, and it also applies to an unlocked KWallet. T
 | Interface, settings dialog, panel and desktop | Isolated Plasma 6.6.7, with the simulated server, light and dark |
 | Writing to and reading from KWallet | Real `kwalletd6`, with a throwaway wallet |
 | Installing, activating, restarting after a crash, updating, removing | Real `systemd --user` and D-Bus, in a throwaway home folder |
-
-Still to verify: listing and changing models with real providers, prices and the real cost notice (on the real Hermes the notice
-exercised was the one about training on data; the cost one, only on the simulated server); attachments with the service under the
-real systemd, dragging from Dolphin, pasting from Spectacle and from browsers, and with a real model; the runner in the
-application launcher (Kickoff), which uses the same plugins, and with the real systemd; real Hindsight data; and the user's click
-in the browser login, which is simulated in the tests.
