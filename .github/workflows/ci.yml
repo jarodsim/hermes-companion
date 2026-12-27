@@ -23,7 +23,8 @@ jobs:
       - name: Install the packages that the tests use
         run: |
           sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends python3-dbus python3-gi python3-websockets dbus-daemon kpackagetool6
+          sudo apt-get install --yes --no-install-recommends \
+            python3-dbus python3-gi python3-websockets dbus-daemon kpackagetool6 plasma-desktoptheme
       - name: Test
         run: ./scripts/test.sh
       - name: Create the packages
