@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.6.0 (unreleased)
+## 1.0.0 (2026-12-27)
 
 - **English interface**, with a Brazilian Portuguese translation. The widget and the service follow the language of the
   session. New languages only need one file in `po/`.
