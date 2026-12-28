@@ -2,7 +2,7 @@
 
 # Hermes Companion
 
-[Português](README.pt-BR.md)
+[Português](README.pt-BR.md) · [KDE Store](https://www.opendesktop.org/p/2385557/) · [Releases](https://github.com/jarodsim/hermes-companion/releases)
 
 Native widget for KDE Plasma 6 that follows a remote [Hermes Agent](https://github.com/NousResearch/hermes-agent)
 instance and talks to it, without opening the browser or the terminal.
@@ -60,8 +60,8 @@ Right click on the panel, choose *Add or Manage Widgets* and look for "Hermes Co
 | Remove and erase login, settings and cache | `./scripts/uninstall.sh --purge` |
 | Create the packages in `dist/` | `./scripts/package.sh` |
 
-The `.plasmoid` file has only the interface. Without the helper service, the widget shows "The helper service did not
-respond".
+The [KDE Store](https://www.opendesktop.org/p/2385557/) and the `.plasmoid` file have only the interface: run the
+script above too. Without the helper service, the widget shows "The helper service did not respond".
 
 ## Set up
 
