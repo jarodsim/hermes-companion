@@ -50,7 +50,8 @@ MouseArea {
     Kirigami.Icon {
         id: icon
         anchors.fill: parent
-        source: "dialog-messages"
+        // From the package, not from the icon theme: the store installs only the widget.
+        source: Qt.resolvedUrl("../icons/io.github.jarodsim.hermescompanion.svg")
         active: compact.containsMouse || drop.containsDrag
         opacity: compact.client.online ? 1 : 0.5
     }

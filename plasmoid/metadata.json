@@ -7,11 +7,11 @@
         "Description": "Monitor and talk to a remote Hermes Agent",
         "Description[pt_BR]": "Acompanhe e converse com um Hermes Agent remoto",
         "EnabledByDefault": true,
-        "Icon": "dialog-messages",
+        "Icon": "io.github.jarodsim.hermescompanion",
         "Id": "io.github.jarodsim.hermescompanion",
         "License": "MIT",
         "Name": "Hermes Companion",
-        "Version": "1.0.0",
+        "Version": "1.1.0",
         "Website": "https://github.com/jarodsim/hermes-companion"
     },
     "X-Plasma-API-Minimum-Version": "6.0"

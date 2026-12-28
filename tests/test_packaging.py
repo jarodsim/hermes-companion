@@ -49,6 +49,8 @@ class Packaging(unittest.TestCase):
         self.assertIn(f".local/share/plasma/plasmoids/{ID}/contents/locale/pt_BR/LC_MESSAGES/plasma_applet_{ID}.mo", installed)
         self.assertIn(".local/share/hermes-companion/locale/pt_BR/LC_MESSAGES/hermes-companion.mo", installed)
         self.assertIn(f".local/share/krunner/dbusplugins/{ID}.desktop", installed)
+        self.assertIn(f".local/share/icons/hicolor/scalable/apps/{ID}.svg", installed)
+        self.assertIn(f".local/share/plasma/plasmoids/{ID}/contents/icons/{ID}.svg", installed)
         self.assertIn("busctl --user emit /krunnerrc org.kde.kconfig.notify ConfigChanged a{saay} 1 Plugins 0", self.calls.read_text())
         unit = (self.home / ".config/systemd/user/hermes-companion.service").read_text()
         self.assertNotIn("@LIB@", unit)

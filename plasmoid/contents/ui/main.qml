@@ -36,7 +36,7 @@ PlasmoidItem {
         return lines.join("\n");
     }
 
-    Plasmoid.icon: "dialog-messages"
+    Plasmoid.icon: "io.github.jarodsim.hermescompanion"
     Plasmoid.status: hermes.chat.prompt ? PlasmaCore.Types.NeedsAttentionStatus
         : hermes.chat.running || hermes.tasks.length ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus
     Plasmoid.busy: false

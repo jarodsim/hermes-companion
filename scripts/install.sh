@@ -27,7 +27,7 @@ then
 fi
 
 # Copies to a folder next to it and swaps at the end: an interrupted copy does not break the current installation.
-mkdir -p "$DATA" "$(dirname "$UNIT_FILE")" "$(dirname "$DBUS_FILE")" "$(dirname "$RUNNER_FILE")"
+mkdir -p "$DATA" "$(dirname "$UNIT_FILE")" "$(dirname "$DBUS_FILE")" "$(dirname "$RUNNER_FILE")" "$(dirname "$ICON_FILE")"
 rm -rf "$LIB.new"
 mkdir "$LIB.new"
 cp -r "$ROOT/daemon/hermes_companion" "$LIB.new/"
@@ -42,6 +42,8 @@ escaped="$(printf '%s' "$LIB" | sed 's/%/%%/g; s/[&|\\]/\\&/g')"
 sed "s|PYTHONPATH=@LIB@|\"PYTHONPATH=$escaped\"|" "$ROOT/packaging/hermes-companion.service.in" > "$UNIT_FILE"
 cp "$ROOT/packaging/$ID.Daemon.service" "$DBUS_FILE"
 cp "$ROOT/packaging/$ID.krunner.desktop" "$RUNNER_FILE"
+# KRunner and Plasma find the icon by name, in the icon theme. The list of widgets uses contents/screenshot.png.
+cp "$ROOT/plasmoid/contents/icons/$ID.svg" "$ICON_FILE"
 
 updating=
 if [ -d "$DATA/plasma/plasmoids/$ID" ]; then

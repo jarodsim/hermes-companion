@@ -1,3 +1,5 @@
+<img src="plasmoid/contents/icons/io.github.jarodsim.hermescompanion.svg" alt="Logo: um balão de conversa com asa" width="112" align="right">
+
 # Hermes Companion
 
 [English](README.md)

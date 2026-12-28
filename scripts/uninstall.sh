@@ -20,7 +20,7 @@ if [ -d "$DATA/plasma/plasmoids/$ID" ]; then
     kpackagetool6 --type Plasma/Applet --remove "$ID" >/dev/null
 fi
 rm -rf "$LIB"
-rm -f "$UNIT_FILE" "$DBUS_FILE" "$RUNNER_FILE"
+rm -f "$UNIT_FILE" "$DBUS_FILE" "$RUNNER_FILE" "$ICON_FILE"
 reload_services
 if [ -n "$purge" ]; then
     rm -rf "$CONFIG/hermes-companion" "$CACHE/hermes-companion"

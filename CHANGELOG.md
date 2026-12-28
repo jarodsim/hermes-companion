@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 (2026-12-27)
+
+- **New logo**, used as the icon of the widget in the panel, in the list of widgets and in KRunner.
+
 ## 1.0.0 (2026-12-27)
 
 - **English interface**, with a Brazilian Portuguese translation. The widget and the service follow the language of the

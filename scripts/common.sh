@@ -11,6 +11,7 @@ LIB="$DATA/hermes-companion"
 UNIT_FILE="$CONFIG/systemd/user/$UNIT"
 DBUS_FILE="$DATA/dbus-1/services/$ID.Daemon.service"
 RUNNER_FILE="$DATA/krunner/dbusplugins/$ID.desktop"
+ICON_FILE="$DATA/icons/hicolor/scalable/apps/$ID.svg"
 VERSION="$(sed -n 's/^__version__ = "\(.*\)"/\1/p' "$ROOT/daemon/hermes_companion/__init__.py")"
 
 # The interface as it is installed: a copy with the compiled translations. The ones of the service go to the second folder.

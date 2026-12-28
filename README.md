@@ -1,3 +1,5 @@
+<img src="plasmoid/contents/icons/io.github.jarodsim.hermescompanion.svg" alt="Logo: a chat bubble with a wing" width="112" align="right">
+
 # Hermes Companion
 
 [Português](README.pt-BR.md)
